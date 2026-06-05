@@ -1,0 +1,23 @@
+{
+  "wakePhrase": "hey claude",
+  "alwaysOnListening": true,
+  "autoSendEnabled": true,
+  "pushToTalkEnabled": true,
+  "pushToTalkHotkey": "Ctrl+Shift+Enter",
+  "debugLogging": false,
+  "fullTranscriptLogging": false,
+  "confidenceThreshold": 0.4,
+  "targetPreference": "last_active_claude",
+  "stt": {
+    "engine": "system.speech",
+    "culture": "en-US",
+    "wakeConfidenceThreshold": 0.6,
+    "captureTimeoutSeconds": 7.0
+  },
+  "workflow": {
+    "overlayEnabled": true,
+    "overlayPosition": "bottom_right",
+    "clipboardHistoryEnabled": true,
+    "notesFolder": null
+  }
+}

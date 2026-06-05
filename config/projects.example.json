@@ -1,0 +1,24 @@
+{
+  "math-9-cbts": {
+    "displayName": "Math 9 CBTN",
+    "folder": "C:\\Users\\Harry T\\Desktop\\math-9-cbts",
+    "aliases": [
+      "math 9 cbts",
+      "math 9 chân trời sáng tạo",
+      "math 9 cbts",
+      "cbts"
+    ],
+    "defaultCommand": "claude"
+  },
+  "math-9-sbt": {
+    "displayName": "Math 9 SBT",
+    "folder": "C:\\Users\\Harry T\\Desktop\\math-9-sbt",
+    "aliases": [
+      "math 9 sbt",
+      "math 9 sách bài tập",
+      "math 9 sbt",
+      "sbt"
+    ],
+    "defaultCommand": "claude"
+  }
+}

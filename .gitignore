@@ -1,0 +1,41 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+*.user
+*.suo
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.userprefs
+
+# Test results
+[Tt]est[Rr]esults/
+*.trx
+
+# Logs
+*.log
+logs/
+
+# OS cruft
+Thumbs.db
+.DS_Store
+
+# Real user config (runtime copies under %APPDATA%\JarvisLite; never commit these)
+/config/projects.json
+/config/settings.json
+
+# Runtime working-memory stores (live under %APPDATA%\JarvisLite\notes by default,
+# but excluded here in case workflow.notesFolder is ever pointed inside the project)
+notes/
+state.json
+journal.jsonl
+clipboard-history.jsonl
+*.jsonl
+
+# Secrets / API keys
+*.secrets
+secrets.json
+appsettings.*.json
+!appsettings.example.json
